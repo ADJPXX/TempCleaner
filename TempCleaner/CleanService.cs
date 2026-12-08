@@ -49,7 +49,7 @@ public static class CleanService
                 }
                 else
                 {
-                    LogService.AddLog("FALHA: ARQUIVO AINDA EXISTE!\n");
+                    LogService.AddLog("FALHA: PASTA AINDA EXISTE!\n");
                 }
             }
             catch (Exception ex)
@@ -66,7 +66,7 @@ public static class CleanService
         {
             foreach (var drive in DriveInfo.GetDrives())
             {
-                if (drive.Name.Equals(@"G:\", StringComparison.OrdinalIgnoreCase))
+                if (drive.Name.Equals(PathsService.CloudDrive, StringComparison.OrdinalIgnoreCase))
                 {
                     continue;
                 }
@@ -92,7 +92,6 @@ public static class CleanService
                 }
             }
         }
-
         catch (Exception ex)
         {
             LogService.AddLog($"FALHA AO LIMPAR A LIXEIRA --- ERRO: {ex.Message}\n");

@@ -2,6 +2,8 @@
 
 public static class PathsService
 {
+    public const string CloudDrive = @"G:\";
+
     public static readonly string LogPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "TempCleaner.log");
     
     public static readonly string TempPorcentagem = Path.GetTempPath();
